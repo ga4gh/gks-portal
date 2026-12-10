@@ -1,7 +1,7 @@
 # GKS Portal
 
 This repository contains information on upcoming Global Alliance for Genomics and Health
-(GA4GH) Genomic Knowledge Standards (GKS) hackathons.
+(GA4GH) Genomic Knowledge Standards (GKS) Think Tanks and hackathons.
 
 ## Hackathons
 
@@ -9,10 +9,10 @@ This repository contains information on upcoming Global Alliance for Genomics an
 
 None at the moment ;(
 
-### GKS Think Tank
+## GKS Think Tanks
 
-GKS Think Tank is a monthly virtual hackathon held on the **last Wednesday of every month**,
-from **2 PM - 3:50 PM EST**.
+GKS Think Tanks are collaborative virtual working sessions offered at Americas-friendly
+and APAC-friendly times.
 
 This is an **informal** space to:
 
@@ -20,10 +20,9 @@ This is an **informal** space to:
 * Collaborate on ideas with the GA4GH community
 * Learn more about GKS
 
-For more information, see the [GKS Think Tank README](./hackathons/gks-think-tank.md).
+See the [Think Tanks schedule](./think-tanks/README.md#schedule) for meeting days and local times.
 
-Since this is a new working session, we'd love feedback on how we can improve. You can
-either create a new issue or discussion.
+Read the [report-outs from individual Think Tank sessions](./think-tanks/report-outs/).
 
 ## Past Hackathons
 
