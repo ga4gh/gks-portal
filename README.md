@@ -22,6 +22,8 @@ This is an **informal** space to:
 
 See the [Think Tanks schedule](./think-tanks/README.md#schedule) for meeting days and local times.
 
+To propose a project, see [Submitting a project proposal](./think-tanks/README.md#submitting-a-project-proposal).
+
 Read the [report-outs from individual Think Tank sessions](./think-tanks/report-outs/).
 
 ## Past Hackathons

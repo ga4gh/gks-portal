@@ -1,7 +1,7 @@
-name: GKS Think Tank Project Proposal
-description: GKS Think Tank Project Proposal
+name: GKS Think Tank Proposal (Americas-Friendly)
+description: Propose a project for the Americas-friendly GKS Think Tank
 title: "[Project title]"
-labels: [GKS Think Tank]
+labels: [GKS Think Tank, Americas-Friendly]
 
 body:
   - type: input

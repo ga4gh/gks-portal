@@ -45,14 +45,17 @@ to the next GKS Think Tank meeting.
 
 We try to aim for around 2-4 breakout rooms each meeting.
 
-#### Submitting a Project Proposals
+#### Submitting a project proposal
 
-To propose a new project, please submit your idea using our
-[GitHub issue template](https://github.com/ga4gh/gks-portal/issues/new?template=think-tank-proposal.yaml).
+Choose the proposal form for the session where you’d like to discuss your project.
 
-If you would like to re-use an existing issue from a prior hackathon, please add the
-GKS Think Tank label and update the issue to include the
-[`Required Maintainer(s) Attendance` section](https://github.com/ga4gh/gks-portal/blob/update-organization-and-gks-think-tank/.github/ISSUE_TEMPLATE/think-tank-proposal.yaml).
+- [Americas-friendly proposal form](https://github.com/ga4gh/gks-portal/issues/new?template=think-tank-proposal-americas.yaml)
+- [APAC-friendly proposal form](https://github.com/ga4gh/gks-portal/issues/new?template=think-tank-proposal-apac.yaml)
+
+Each form applies the `GKS Think Tank` label and its session label. If you reuse an
+existing issue, add `GKS Think Tank` and the appropriate session label
+(`Americas-Friendly` or `APAC-Friendly`). Add a **Required Maintainer(s) Attendance**
+section and list the GitHub handles of any maintainers who need to attend.
 
 #### Expressing interest
 
